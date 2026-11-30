@@ -1,6 +1,6 @@
 # Tharindu — Always building.
 
-The profile README gives a glass-inspired preview and links to the interactive portfolio at https://tharindu-portfolio-rho.vercel.app/. GitHub controls the surrounding profile layout; the linked site provides the full custom interface and playable Snake game.
+The profile README gives a glass-inspired preview and links to the interactive portfolio at https://tharindu-portfolio-tau.vercel.app/. GitHub controls the surrounding profile layout; the linked site provides the full custom interface and playable Snake game.
 
 ## Preview
 

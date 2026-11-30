@@ -4,6 +4,9 @@ const path = require('node:path');
 const { calendarFromHTML, summarizeCalendar, languageSummary, dateKey } = require('./profile-data.cjs');
 const { makeCover, makeLinkButton, makeLanguageBadges, makeDashboard, makeTechMeters, makeSnakeSVG } = require('./design-art.cjs');
 const { makeSnakeGIF } = require('./render-arcade.cjs');
+const neo = require('./neo-art.cjs');
+const PORTFOLIO = 'https://tharindu-portfolio-tau.vercel.app/';
+const LINKEDIN = 'https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/';
 const root = path.resolve(__dirname, '..');
 const username = process.env.PROFILE_USERNAME || 'Tharindu336';
 if (!/^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?$/i.test(username)) throw new Error('Invalid GitHub username.');
@@ -45,6 +48,7 @@ async function collect() {
     user: { name: user.name || username, url: user.html_url, publicRepos: user.public_repos, followers: user.followers, following: user.following, joined: user.created_at },
     stats: { ...summarizeCalendar(days), stars: own.reduce((n, r) => n + r.stargazers_count, 0), forks: own.reduce((n, r) => n + r.forks_count, 0), ownRepos: own.length },
     days, languages: languageSummary(languages), languageScope: 'Language bytes across owned public repositories; Jupyter Notebook files excluded.',
+    projects: [...own].filter(r => r.name.toLowerCase() !== username.toLowerCase() && !r.archived).sort((a, b) => b.pushed_at.localeCompare(a.pushed_at)).slice(0, 6).map(r => ({ name: r.name, url: r.html_url, description: r.description, language: r.language, stars: r.stargazers_count, forks: r.forks_count, pushedAt: r.pushed_at, topics: r.topics || [] })),
     recent: own.sort((a, b) => b.pushed_at.localeCompare(a.pushed_at)).slice(0, 5).map(r => ({ name: r.name, url: r.html_url, pushedAt: r.pushed_at, language: r.language }))
   };
   return data;
@@ -53,7 +57,7 @@ async function main() {
   const data = process.argv.includes('--cached') ? JSON.parse(fs.readFileSync(path.join(root, 'generated/profile-data.json'), 'utf8')) : await collect();
   // Render in memory before replacing the last known good snapshot.
   const dashboard = makeDashboard(data), snake = makeSnakeSVG(), gif = makeSnakeGIF();
-  fs.mkdirSync(path.join(root, 'generated'), { recursive: true });
+  fs.mkdirSync(path.join(root, 'generated/neo'), { recursive: true });
   const files = {
     'generated/profile-data.json': JSON.stringify(data, null, 2) + '\n',
     'profile-data.js': 'window.GITHUB_PROFILE = ' + JSON.stringify(data).replaceAll('<', '\\u003c') + ';\n',
@@ -64,8 +68,15 @@ async function main() {
     'profile-activity.svg': dashboard,
     'profile-tech.svg': makeTechMeters(data),
     'profile-snake-still.svg': snake,
-    'profile-snake.gif': gif
+    'profile-snake.gif': gif,
+    'generated/neo/hero.svg': neo.makeHero(data),
+    'generated/neo/stats.svg': neo.makeStats(data),
+    'generated/neo/activity.svg': neo.makeActivity(data),
+    'generated/neo/languages.svg': neo.makeLanguages(data),
+    'generated/neo/footer.svg': neo.makeFooter(),
+    'README.md': neo.makeReadme(data, PORTFOLIO, LINKEDIN)
   };
+  neo.projectsOf(data).slice(0, 6).forEach((p, i) => { files[`generated/neo/project-${i + 1}.svg`] = neo.makeProjectCard(p, i, data.generatedAt); });
   for (const [file, contents] of Object.entries(files)) fs.writeFileSync(path.join(root, file), contents);
   console.log(`Generated dashboard: ${data.stats.total} contributions, ${data.stats.ownRepos} owned public repos, ${data.languages.length} languages. Snapshot ${data.generatedAt}`);
 }

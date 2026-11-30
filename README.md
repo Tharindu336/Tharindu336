@@ -1,42 +1,44 @@
+<!-- This README is regenerated automatically by scripts/generate-profile.cjs. Edit the script, not this file. -->
 <p align="center">
-  <a href="https://tharindu-portfolio-rho.vercel.app/">
-    <img src="./profile-cover.svg" alt="Tharindu — Always building. Open the interactive glass portfolio." width="100%">
+  <a href="https://tharindu-portfolio-tau.vercel.app/"><img src="./generated/neo/hero.svg" alt="Hi, I'm Tharindu — AI Engineer and computer science student from Kandy, Sri Lanka" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://tharindu-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1a1408?style=for-the-badge&logo=vercel&logoColor=facc15" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/"><img src="https://img.shields.io/badge/LinkedIn-1a1408?style=for-the-badge&logo=linkedin&logoColor=fde68a" alt="LinkedIn"></a>
+  <a href="https://github.com/Tharindu336?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1a1408?style=for-the-badge&logo=github&logoColor=fb923c" alt="Repositories"></a>
+  <img src="https://komarev.com/ghpvc/?username=Tharindu336&label=VISITORS&color=ca8a04&style=for-the-badge" alt="Profile visitors">
+</p>
+
+<img src="./generated/neo/stats.svg" alt="Live GitHub stats" width="100%">
+
+<h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>
+
+<p align="center">
+  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-1.svg" alt="Ananke — Human Behavioral model using Computed Vision  " width="32%"></a>
+  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-2.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/tharindu-portfolio"><img src="./generated/neo/project-3.svg" alt="tharindu-portfolio — project" width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tharindu336/Portfolio"><img src="./generated/neo/project-4.svg" alt="Portfolio — Personal Portfolio" width="32%"></a>
+  <a href="https://github.com/Tharindu336/PatientPrepSL"><img src="./generated/neo/project-5.svg" alt="PatientPrepSL — Patients consulting AI powered Mobile app guide by Virtusa pvt ltd" width="32%"></a>
+  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-6.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
+</p>
+
+<img src="./generated/neo/activity.svg" alt="Contribution radar for the last 12 months" width="100%">
+
+<img src="./generated/neo/languages.svg" alt="Language mix across my original public repositories" width="100%">
+
+<p align="center">
+  <a href="https://tharindu-portfolio-tau.vercel.app/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./profile-snake-still.svg">
+      <img src="./profile-snake.gif" alt="Autopilot Snake — play the full game in the interactive portfolio" width="100%">
+    </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://tharindu-portfolio-rho.vercel.app/"><img src="./profile-link-portfolio.svg" alt="Open the interactive glass portfolio" width="300"></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/"><img src="./profile-link-connect.svg" alt="Let's connect on LinkedIn" width="300"></a>
-</p>
+<img src="./generated/neo/footer.svg" alt="Learn. Make. Repeat." width="100%">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tharindu336&amp;label=PROFILE+VISITORS&amp;color=456b55&amp;style=for-the-badge" alt="GitHub profile visitor count">
-</p>
-
-<p align="center">
-  I'm <strong>Tharindu Abeysinghe</strong>, a computer science student and software builder in Kandy, Sri Lanka.
-  <br>
-  Curious by default. Always learning by making.
-</p>
-
-<p align="center">
-  <img src="./profile-tech.svg" alt="Glass-themed technology toolkit with real public repository language shares." width="100%">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./profile-snake-still.svg">
-    <img src="./profile-snake.gif" alt="Animated Snake game preview with portals, power-ups, combos, and an autopilot. Play the full game in the interactive portfolio." width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./profile-activity.svg" alt="Glass-themed GitHub contribution activity, streaks, and contribution calendar." width="100%">
-</p>
-
-<p align="center">
-  <img src="./profile-languages.svg" alt="Glass language badges showing the actual share of each language in owned public repositories." width="100%">
-</p>
-
-<p align="center"><strong>LEARN. MAKE. REPEAT.</strong></p>
+<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-11-30 07:57 SLT</sub></p>
