@@ -1,7 +1,7 @@
 {
   "username": "Tharindu336",
-  "generatedAt": "2026-11-29T20:43:06.022Z",
-  "calendarSource": "GitHub GraphQL contribution calendar",
+  "generatedAt": "2026-11-30T02:27:37.731Z",
+  "calendarSource": "Public GitHub contribution calendar",
   "user": {
     "name": "Tharindu Abeysinghe ",
     "url": "https://github.com/Tharindu336",
@@ -20,10 +20,6 @@
       "count": 16
     },
     "months": [
-      {
-        "date": "2025-11",
-        "count": 0
-      },
       {
         "date": "2025-12",
         "count": 0
@@ -80,10 +76,6 @@
     "ownRepos": 14
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0
@@ -1539,6 +1531,10 @@
     {
       "date": "2026-11-29",
       "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
     }
   ],
   "languages": [
@@ -1574,11 +1570,73 @@
     }
   ],
   "languageScope": "Language bytes across owned public repositories; Jupyter Notebook files excluded.",
+  "projects": [
+    {
+      "name": "Ananke",
+      "url": "https://github.com/Tharindu336/Ananke",
+      "description": "Human Behavioral model using Computed Vision  ",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-09-24T05:38:07Z",
+      "topics": []
+    },
+    {
+      "name": "Industrial-Application-development-project---ITE5622",
+      "url": "https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622",
+      "description": "Code Sharing Environment for Industrial Application development project",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-08T08:25:15Z",
+      "topics": []
+    },
+    {
+      "name": "tharindu-portfolio",
+      "url": "https://github.com/Tharindu336/tharindu-portfolio",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-07T08:48:58Z",
+      "topics": []
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/Tharindu336/Portfolio",
+      "description": "Personal Portfolio",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-07T08:31:13Z",
+      "topics": []
+    },
+    {
+      "name": "PatientPrepSL",
+      "url": "https://github.com/Tharindu336/PatientPrepSL",
+      "description": "Patients consulting AI powered Mobile app guide by Virtusa pvt ltd",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-01T13:43:10Z",
+      "topics": []
+    },
+    {
+      "name": "NeuroAurum",
+      "url": "https://github.com/Tharindu336/NeuroAurum",
+      "description": "Intelligent Real Estate price predictor",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-05-20T11:53:01Z",
+      "topics": []
+    }
+  ],
   "recent": [
     {
       "name": "Tharindu336",
       "url": "https://github.com/Tharindu336/Tharindu336",
-      "pushedAt": "2026-11-29T07:43:26Z",
+      "pushedAt": "2026-11-29T20:43:08Z",
       "language": "JavaScript"
     },
     {

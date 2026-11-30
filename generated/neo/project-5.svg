@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="190" viewBox="0 0 390 190" role="img" aria-labelledby="title"><title id="title">PatientPrepSL: Patients consulting AI powered Mobile app guide by Virtusa pvt ltd (TypeScript). Last pushed 5mo ago.</title>
+<defs>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fef3c7"/><stop offset=".5" stop-color="#facc15"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a2110"/><stop offset="1" stop-color="#110d06"/></linearGradient>
+<filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="50"/></filter>
+<filter id="glow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="cardClip"><rect width="390" height="190" rx="22"/></clipPath>
+<pattern id="scanP" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fffbeb" opacity=".028"/></pattern>
+<linearGradient id="holoG" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fef3c7" stop-opacity=".09"/><stop offset=".55" stop-color="#fdba74" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.fade{opacity:0;animation:fade .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.drift{animation:drift 16s ease-in-out infinite alternate}
+.drift2{animation:drift 22s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-90px,40px)}}
+.sweep{stroke-dasharray:120 1400;animation:sweep 6s linear infinite}
+@keyframes sweep{to{stroke-dashoffset:-1520}}
+.rimrun{stroke-dasharray:70 930;animation:rimrun 10s linear infinite}
+@keyframes rimrun{to{stroke-dashoffset:-1000}}
+.glide{stroke-opacity:0;animation:glide 4s cubic-bezier(.6,0,1,.5) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.anim{display:none}.fade,.cell{opacity:1!important;transform:none!important}.grow{transform:none!important}.draw{stroke-dashoffset:0!important}}.holo{animation:holo 7s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes holo{0%{transform:translateX(0)}35%,100%{transform:translateX(720px)}}
+.nudge{animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{50%{transform:translate(2px,-2px)}}
+.idx{animation:idx 6s ease-in-out infinite}
+@keyframes idx{50%{stroke-opacity:.26}}</style>
+<radialGradient id="warm" cx="0" cy="0" r="1.1"><stop stop-color="#facc15" stop-opacity=".1"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffbeb" stop-opacity=".5"/><stop offset=".3" stop-color="#facc15" stop-opacity=".14"/><stop offset=".75" stop-color="#facc15" stop-opacity=".06"/><stop offset="1" stop-color="#fbbf24" stop-opacity=".35"/></linearGradient>
+<rect width="390" height="190" rx="22" fill="#0b0804"/><rect width="390" height="190" rx="22" fill="url(#warm)"/>
+
+<circle class="drift" cx="370" cy="10" r="90" fill="#fdba74" opacity=".2" filter="url(#blur)"/>
+<rect x="1" y="1" width="388" height="188" rx="21" fill="url(#card)" fill-opacity=".72"/>
+<text class="idx" x="372" y="150" font-family="'Segoe UI Black','Arial Black','Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="118" font-weight="900" text-anchor="end" fill="none" stroke="#fdba74" stroke-opacity=".1" stroke-width="1.4">05</text>
+<path d="M390 34.2 H321.9 L310.6 22.9 H261.2" fill="none" stroke="#fdba74" stroke-opacity=".22" stroke-width="1.2"/><circle cx="261.2" cy="22.9" r="2.6" fill="none" stroke="#fdba74" stroke-opacity=".5"/><path d="M390 70.4 H323 L302.8 50.2 H237.9" fill="none" stroke="#fdba74" stroke-opacity=".22" stroke-width="1.2"/><circle cx="237.9" cy="50.2" r="2.6" fill="none" stroke="#fdba74" stroke-opacity=".5"/><path d="M390 97.6 H310.8 L291.8 78.6 H215.2" fill="none" stroke="#fdba74" stroke-opacity=".22" stroke-width="1.2"/><circle cx="215.2" cy="78.6" r="2.6" fill="none" stroke="#fdba74" stroke-opacity=".5"/><path d="M390 131.6 H307.9 L288.7 150.8 H226.6" fill="none" stroke="#fdba74" stroke-opacity=".22" stroke-width="1.2"/><circle cx="226.6" cy="150.8" r="2.6" fill="none" stroke="#fdba74" stroke-opacity=".5"/><g class="anim"><circle r="2.2" fill="#fffbeb" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.2s" repeatCount="indefinite" path="M390 34.2 H321.9 L310.6 22.9 H261.2"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3.2s" begin="-0.1s" repeatCount="indefinite"/></circle><circle r="2.2" fill="#fffbeb" filter="url(#glow)"><animateMotion dur="4.3s" begin="-2.3s" repeatCount="indefinite" path="M390 70.4 H323 L302.8 50.2 H237.9"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="4.3s" begin="-0.3s" repeatCount="indefinite"/></circle><circle r="2.2" fill="#fffbeb" filter="url(#glow)"><animateMotion dur="2.5s" begin="-2s" repeatCount="indefinite" path="M390 97.6 H310.8 L291.8 78.6 H215.2"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.5s" begin="-1s" repeatCount="indefinite"/></circle><circle r="2.2" fill="#fffbeb" filter="url(#glow)"><animateMotion dur="3.5s" begin="-0.7s" repeatCount="indefinite" path="M390 131.6 H307.9 L288.7 150.8 H226.6"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3.5s" begin="-3.4s" repeatCount="indefinite"/></circle></g>
+<g clip-path="url(#cardClip)"><g transform="skewX(-24)"><rect class="holo" x="-200" y="0" width="120" height="190" fill="url(#holoG)" style="animation-delay:5.6s"/></g></g>
+<rect class="sweep" x="1" y="1" width="388" height="188" rx="21" fill="none" stroke="#fdba74" stroke-width="1.6" style="animation-delay:-5.2s"/>
+<path d="M10 20V10H20M370 10H380V20M380 170V180H370M20 180H10V170" fill="none" stroke="#fdba74" stroke-opacity="0.5" stroke-width="1.5"/>
+<g class="fade" style="animation-delay:0.3s">
+<text x="24" y="38" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" fill="#fdba74" letter-spacing="2.5">PROJECT_05</text>
+<text x="330" y="31" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" fill="#8f8269" text-anchor="end" letter-spacing="1">5MO AGO</text><rect x="338" y="28" width="4" height="4" rx="1" fill="#fdba74" fill-opacity="1"/><rect x="344" y="25.8" width="4" height="6.2" rx="1" fill="#fdba74" fill-opacity="1" class="pulse"/><rect x="350" y="23.6" width="4" height="8.4" rx="1" fill="#ffffff" fill-opacity="0.12"/><rect x="356" y="21.4" width="4" height="10.6" rx="1" fill="#ffffff" fill-opacity="0.12"/><rect x="362" y="19.2" width="4" height="12.8" rx="1" fill="#ffffff" fill-opacity="0.12"/>
+<text x="24" y="72" font-family="'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" fill="#fffbeb" font-weight="700">PatientPrepSL</text>
+<text x="24" y="100" font-family="'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#c9b78e" >Patients consulting AI powered Mobile app</text><text x="24" y="119" font-family="'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#c9b78e" >guide by Virtusa pvt ltd</text>
+<line x1="24" y1="158" x2="366" y2="158" stroke="#ffffff" stroke-opacity=".07"/>
+<circle class="pulse" cx="30" cy="174" r="7" fill="#fdba74" opacity=".25"/><circle cx="30" cy="174" r="4.5" fill="#fdba74"/>
+<text x="42" y="178" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#e9dcb8" >TypeScript</text>
+<text x="320" y="178" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#e9dcb8" text-anchor="end">★ 0</text>
+<g class="nudge"><text x="366" y="178" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#fdba74" text-anchor="end" font-weight="700">OPEN ↗</text></g>
+</g>
+<rect width="390" height="190" rx="22" fill="url(#scanP)"/>
+<rect x=".75" y=".75" width="388.5" height="188.5" rx="22" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect class="rimrun" x=".75" y=".75" width="388.5" height="188.5" rx="22" fill="none" stroke="#facc15" stroke-opacity=".35" stroke-width="5" pathLength="1000"/>
+<rect class="rimrun" x=".75" y=".75" width="388.5" height="188.5" rx="22" fill="none" stroke="#fffbeb" stroke-width="1.6" pathLength="1000"/><path d="M28 1 H362" stroke="#fffbeb" stroke-opacity=".5" stroke-linecap="round"/>
+</svg>
