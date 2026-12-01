@@ -1,17 +1,17 @@
 {
   "username": "Tharindu336",
-  "generatedAt": "2026-12-01T02:51:45.930Z",
+  "generatedAt": "2026-12-01T05:49:16.335Z",
   "calendarSource": "GitHub GraphQL contribution calendar",
   "user": {
     "name": "Tharindu Abeysinghe ",
     "url": "https://github.com/Tharindu336",
     "publicRepos": 15,
     "followers": 12,
-    "following": 10,
+    "following": 8,
     "joined": "2024-04-10T07:04:36Z"
   },
   "stats": {
-    "total": 59,
+    "total": 61,
     "activeDays": 14,
     "currentStreak": 2,
     "longestStreak": 2,
@@ -70,10 +70,10 @@
       },
       {
         "date": "2026-12",
-        "count": 5
+        "count": 7
       }
     ],
-    "last30": 17,
+    "last30": 19,
     "activeRate": 0.038356164383561646,
     "stars": 1,
     "forks": 0,
@@ -1538,39 +1538,39 @@
     },
     {
       "date": "2026-12-01",
-      "count": 5
+      "count": 7
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 367837,
-      "percent": 47.4836089592738
+      "bytes": 370299,
+      "percent": 47.64998590956644
     },
     {
       "name": "TypeScript",
       "bytes": 202365,
-      "percent": 26.123039626365596
+      "percent": 26.04027933801985
     },
     {
       "name": "CSS",
       "bytes": 131446,
-      "percent": 16.968196411075294
+      "percent": 16.914439541745644
     },
     {
       "name": "Python",
       "bytes": 45047,
-      "percent": 5.81505974871589
+      "percent": 5.796637083190177
     },
     {
       "name": "HTML",
       "bytes": 21726,
-      "percent": 2.8045816169911744
+      "percent": 2.795696434155211
     },
     {
       "name": "Prolog",
       "bytes": 6240,
-      "percent": 0.8055136375782439
+      "percent": 0.8029616933226787
     }
   ],
   "languageScope": "Language bytes across owned public repositories; Jupyter Notebook files excluded.",
@@ -1640,7 +1640,7 @@
     {
       "name": "Tharindu336",
       "url": "https://github.com/Tharindu336/Tharindu336",
-      "pushedAt": "2026-12-01T02:51:32Z",
+      "pushedAt": "2026-12-01T02:51:48Z",
       "language": "JavaScript"
     },
     {
