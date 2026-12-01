@@ -22,15 +22,15 @@
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-1.svg" alt="Ananke — Human Behavioral model using Computed Vision  " width="32%"></a>
-  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-2.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
-  <a href="https://github.com/Tharindu336/tharindu-portfolio"><img src="./generated/neo/project-3.svg" alt="tharindu-portfolio — project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/tharindu-portfolio"><img src="./generated/neo/project-1.svg" alt="tharindu-portfolio — project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-2.svg" alt="Ananke — Human Behavioral model using Computed Vision  " width="32%"></a>
+  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-3.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/Portfolio"><img src="./generated/neo/project-4.svg" alt="Portfolio — Personal Portfolio" width="32%"></a>
-  <a href="https://github.com/Tharindu336/PatientPrepSL"><img src="./generated/neo/project-5.svg" alt="PatientPrepSL — Patients consulting AI powered Mobile app guide by Virtusa pvt ltd" width="32%"></a>
-  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-6.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
+  <a href="https://github.com/Tharindu336/PatientPrepSL"><img src="./generated/neo/project-4.svg" alt="PatientPrepSL — Patients consulting AI powered Mobile app guide by Virtusa pvt ltd" width="32%"></a>
+  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-5.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
+  <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-6.svg" alt="health-diagnosis — project" width="32%"></a>
 </p>
 
 <img src="./generated/neo/activity.svg" alt="Contribution radar for the last 12 months" width="100%">
@@ -48,4 +48,4 @@
 
 <img src="./generated/neo/footer.svg" alt="Learn. Make. Repeat." width="100%">
 
-<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-11-30 07:57 SLT</sub></p>
+<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-01 08:21 SLT</sub></p>

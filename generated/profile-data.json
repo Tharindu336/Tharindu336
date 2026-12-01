@@ -1,23 +1,23 @@
 {
   "username": "Tharindu336",
-  "generatedAt": "2026-11-30T02:27:37.731Z",
-  "calendarSource": "Public GitHub contribution calendar",
+  "generatedAt": "2026-12-01T02:51:45.930Z",
+  "calendarSource": "GitHub GraphQL contribution calendar",
   "user": {
     "name": "Tharindu Abeysinghe ",
     "url": "https://github.com/Tharindu336",
-    "publicRepos": 16,
+    "publicRepos": 15,
     "followers": 12,
-    "following": 9,
+    "following": 10,
     "joined": "2024-04-10T07:04:36Z"
   },
   "stats": {
     "total": 59,
-    "activeDays": 13,
-    "currentStreak": 0,
+    "activeDays": 14,
+    "currentStreak": 2,
     "longestStreak": 2,
     "bestDay": {
-      "date": "2026-07-07",
-      "count": 16
+      "date": "2026-10-16",
+      "count": 12
     },
     "months": [
       {
@@ -50,7 +50,7 @@
       },
       {
         "date": "2026-07",
-        "count": 23
+        "count": 7
       },
       {
         "date": "2026-08",
@@ -62,24 +62,24 @@
       },
       {
         "date": "2026-10",
-        "count": 13
+        "count": 12
       },
       {
         "date": "2026-11",
-        "count": 0
+        "count": 12
+      },
+      {
+        "date": "2026-12",
+        "count": 5
       }
     ],
-    "last30": 0,
-    "activeRate": 0.03561643835616438,
+    "last30": 17,
+    "activeRate": 0.038356164383561646,
     "stars": 1,
     "forks": 0,
-    "ownRepos": 14
+    "ownRepos": 13
   },
   "days": [
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
     {
       "date": "2025-12-02",
       "count": 0
@@ -950,7 +950,7 @@
     },
     {
       "date": "2026-07-07",
-      "count": 16
+      "count": 0
     },
     {
       "date": "2026-07-08",
@@ -1354,7 +1354,7 @@
     },
     {
       "date": "2026-10-16",
-      "count": 13
+      "count": 12
     },
     {
       "date": "2026-10-17",
@@ -1534,43 +1534,57 @@
     },
     {
       "date": "2026-11-30",
-      "count": 0
+      "count": 12
+    },
+    {
+      "date": "2026-12-01",
+      "count": 5
     }
   ],
   "languages": [
     {
-      "name": "TypeScript",
-      "bytes": 202365,
-      "percent": 33.546627765298766
+      "name": "JavaScript",
+      "bytes": 367837,
+      "percent": 47.4836089592738
     },
     {
-      "name": "JavaScript",
-      "bytes": 197483,
-      "percent": 32.737324591577085
+      "name": "TypeScript",
+      "bytes": 202365,
+      "percent": 26.123039626365596
     },
     {
       "name": "CSS",
-      "bytes": 130787,
-      "percent": 21.68093694828715
+      "bytes": 131446,
+      "percent": 16.968196411075294
     },
     {
       "name": "Python",
       "bytes": 45047,
-      "percent": 7.467570681409401
+      "percent": 5.81505974871589
     },
     {
       "name": "HTML",
-      "bytes": 21313,
-      "percent": 3.533117276020125
+      "bytes": 21726,
+      "percent": 2.8045816169911744
     },
     {
       "name": "Prolog",
       "bytes": 6240,
-      "percent": 1.0344227374074781
+      "percent": 0.8055136375782439
     }
   ],
   "languageScope": "Language bytes across owned public repositories; Jupyter Notebook files excluded.",
   "projects": [
+    {
+      "name": "tharindu-portfolio",
+      "url": "https://github.com/Tharindu336/tharindu-portfolio",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-01T02:51:29Z",
+      "topics": []
+    },
     {
       "name": "Ananke",
       "url": "https://github.com/Tharindu336/Ananke",
@@ -1592,26 +1606,6 @@
       "topics": []
     },
     {
-      "name": "tharindu-portfolio",
-      "url": "https://github.com/Tharindu336/tharindu-portfolio",
-      "description": null,
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-07-07T08:48:58Z",
-      "topics": []
-    },
-    {
-      "name": "Portfolio",
-      "url": "https://github.com/Tharindu336/Portfolio",
-      "description": "Personal Portfolio",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-07-07T08:31:13Z",
-      "topics": []
-    },
-    {
       "name": "PatientPrepSL",
       "url": "https://github.com/Tharindu336/PatientPrepSL",
       "description": "Patients consulting AI powered Mobile app guide by Virtusa pvt ltd",
@@ -1630,13 +1624,29 @@
       "forks": 0,
       "pushedAt": "2026-05-20T11:53:01Z",
       "topics": []
+    },
+    {
+      "name": "health-diagnosis",
+      "url": "https://github.com/Tharindu336/health-diagnosis",
+      "description": null,
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-04-11T07:22:38Z",
+      "topics": []
     }
   ],
   "recent": [
     {
       "name": "Tharindu336",
       "url": "https://github.com/Tharindu336/Tharindu336",
-      "pushedAt": "2026-11-29T20:43:08Z",
+      "pushedAt": "2026-12-01T02:51:32Z",
+      "language": "JavaScript"
+    },
+    {
+      "name": "tharindu-portfolio",
+      "url": "https://github.com/Tharindu336/tharindu-portfolio",
+      "pushedAt": "2026-12-01T02:51:29Z",
       "language": "JavaScript"
     },
     {
@@ -1652,16 +1662,10 @@
       "language": "JavaScript"
     },
     {
-      "name": "tharindu-portfolio",
-      "url": "https://github.com/Tharindu336/tharindu-portfolio",
-      "pushedAt": "2026-07-07T08:48:58Z",
-      "language": "JavaScript"
-    },
-    {
-      "name": "Portfolio",
-      "url": "https://github.com/Tharindu336/Portfolio",
-      "pushedAt": "2026-07-07T08:31:13Z",
-      "language": "JavaScript"
+      "name": "PatientPrepSL",
+      "url": "https://github.com/Tharindu336/PatientPrepSL",
+      "pushedAt": "2026-07-01T13:43:10Z",
+      "language": "TypeScript"
     }
   ]
 }
