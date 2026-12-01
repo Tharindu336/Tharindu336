@@ -10,6 +10,13 @@
   <img src="https://komarev.com/ghpvc/?username=Tharindu336&label=VISITORS&color=ca8a04&style=for-the-badge" alt="Profile visitors">
 </p>
 
+<h3 align="center">🟢 Live now</h3>
+
+<p align="center">
+  <a href="https://forest-watch-two.vercel.app/"><img src="https://img.shields.io/badge/Forest--Watch%20SL-Open%20live%20site-1a1408?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="Forest-Watch SL live site"></a><br>
+  <sub>Satellite early warnings of forest degradation for four Sri Lankan forests · <a href="https://forest-watch-two.vercel.app/">forest-watch-two.vercel.app</a></sub>
+</p>
+
 <img src="./generated/neo/stats.svg" alt="Live GitHub stats" width="100%">
 
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>

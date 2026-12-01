@@ -689,8 +689,16 @@ function makeFooter() {
 }
 
 /* ---------- README ---------- */
-function makeReadme(data, portfolio, linkedin) {
+function makeReadme(data, portfolio, linkedin, live = []) {
   const projects = projectsOf(data).slice(0, 6), u = data.username;
+  const liveBlock = live.length ? `
+<h3 align="center">🟢 Live now</h3>
+
+${live.map(p => `<p align="center">
+  <a href="${esc(p.url)}"><img src="https://img.shields.io/badge/${encodeURIComponent(p.name.replaceAll('-', '--'))}-Open%20live%20site-1a1408?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="${esc(p.name)} live site"></a><br>
+  <sub>${esc(p.blurb)} · <a href="${esc(p.url)}">${esc(p.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a></sub>
+</p>`).join('\n\n')}
+` : '';
   const rows = [];
   for (let i = 0; i < projects.length; i += 3) {
     rows.push('<p align="center">\n' + projects.slice(i, i + 3).map((p, j) =>
@@ -707,7 +715,7 @@ function makeReadme(data, portfolio, linkedin) {
   <a href="https://github.com/${u}?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1a1408?style=for-the-badge&logo=github&logoColor=fb923c" alt="Repositories"></a>
   <img src="https://komarev.com/ghpvc/?username=${u}&label=VISITORS&color=ca8a04&style=for-the-badge" alt="Profile visitors">
 </p>
-
+${liveBlock}
 <img src="./generated/neo/stats.svg" alt="Live GitHub stats" width="100%">
 
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>

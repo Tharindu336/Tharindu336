@@ -7,6 +7,10 @@ const { makeSnakeGIF } = require('./render-arcade.cjs');
 const neo = require('./neo-art.cjs');
 const PORTFOLIO = 'https://tharindu-portfolio-tau.vercel.app/';
 const LINKEDIN = 'https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/';
+// Deployed projects, shown under the badges. Listed by hand: their repos may be private.
+const LIVE = [
+  { name: 'Forest-Watch SL', url: 'https://forest-watch-two.vercel.app/', blurb: 'Satellite early warnings of forest degradation for four Sri Lankan forests' }
+];
 const root = path.resolve(__dirname, '..');
 const username = process.env.PROFILE_USERNAME || 'Tharindu336';
 if (!/^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?$/i.test(username)) throw new Error('Invalid GitHub username.');
@@ -74,7 +78,7 @@ async function main() {
     'generated/neo/activity.svg': neo.makeActivity(data),
     'generated/neo/languages.svg': neo.makeLanguages(data),
     'generated/neo/footer.svg': neo.makeFooter(),
-    'README.md': neo.makeReadme(data, PORTFOLIO, LINKEDIN)
+    'README.md': neo.makeReadme(data, PORTFOLIO, LINKEDIN, LIVE)
   };
   neo.projectsOf(data).slice(0, 6).forEach((p, i) => { files[`generated/neo/project-${i + 1}.svg`] = neo.makeProjectCard(p, i, data.generatedAt); });
   for (const [file, contents] of Object.entries(files)) fs.writeFileSync(path.join(root, file), contents);
