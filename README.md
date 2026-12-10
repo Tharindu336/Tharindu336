@@ -17,6 +17,11 @@
   <sub>Satellite early warnings of forest degradation for four Sri Lankan forests · <a href="https://forest-watch-two.vercel.app/">forest-watch-two.vercel.app</a></sub>
 </p>
 
+<p align="center">
+  <a href="https://dakshastra.vercel.app/"><img src="https://img.shields.io/badge/Dakshastra-Open%20live%20site-1a1408?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="Dakshastra live site"></a><br>
+  <sub>AI study helper for university students, built from their own slides, notes and past papers · <a href="https://dakshastra.vercel.app/">dakshastra.vercel.app</a></sub>
+</p>
+
 <img src="./generated/neo/stats.svg" alt="Live GitHub stats" width="100%">
 
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>

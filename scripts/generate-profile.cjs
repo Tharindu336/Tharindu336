@@ -9,7 +9,8 @@ const PORTFOLIO = 'https://tharindu-portfolio-tau.vercel.app/';
 const LINKEDIN = 'https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/';
 // Deployed projects, shown under the badges. Listed by hand: their repos may be private.
 const LIVE = [
-  { name: 'Forest-Watch SL', url: 'https://forest-watch-two.vercel.app/', blurb: 'Satellite early warnings of forest degradation for four Sri Lankan forests' }
+  { name: 'Forest-Watch SL', url: 'https://forest-watch-two.vercel.app/', blurb: 'Satellite early warnings of forest degradation for four Sri Lankan forests' },
+  { name: 'Dakshastra', url: 'https://dakshastra.vercel.app/', blurb: 'AI study helper for university students, built from their own slides, notes and past papers' }
 ];
 const root = path.resolve(__dirname, '..');
 const username = process.env.PROFILE_USERNAME || 'Tharindu336';
