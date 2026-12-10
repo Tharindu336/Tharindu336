@@ -141,10 +141,11 @@ function makeGem({ cx, cy, R, n = 8, frames = 8, tilt = .27, dur = 3 }) {
   return { ...Object.fromEntries(Object.entries(layers).map(([k, v]) => [k, v.join('')])), faces: F.length, crown };
 }
 
-function makeHero(data) {
+function makeHero(data, shipping) {
   const W = 1200, H = 600, GX = 880, GY = 255, HZ = 452, Rr = rng(1336);
   const { greeting, stamp } = slt(data.generatedAt), s = data.stats || {}, u = data.user || {};
-  let latest = projectsOf(data)[0]?.name || 'something new';
+  // A hand-picked project wins; otherwise the most recently pushed public repo
+  let latest = shipping || projectsOf(data)[0]?.name || 'something new';
   if (latest.length > 34) latest = latest.slice(0, 33) + '…';
   const top = data.languages?.[0];
   const roles = ['Computer Vision Builder', 'AI Engineer', 'Machine Learning Tinkerer', 'Computer Science Student'];

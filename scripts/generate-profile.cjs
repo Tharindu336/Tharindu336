@@ -12,6 +12,8 @@ const LIVE = [
   { name: 'Forest-Watch SL', url: 'https://forest-watch-two.vercel.app/', blurb: 'Satellite early warnings of forest degradation for four Sri Lankan forests' },
   { name: 'Dakshastra', url: 'https://dakshastra.vercel.app/', blurb: 'AI study helper for university students, built from their own slides, notes and past papers' }
 ];
+// Shown after "now shipping →" on the hero card. Leave empty to show the latest public repo.
+const SHIPPING = 'Dakshastra';
 const root = path.resolve(__dirname, '..');
 const username = process.env.PROFILE_USERNAME || 'Tharindu336';
 if (!/^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?$/i.test(username)) throw new Error('Invalid GitHub username.');
@@ -74,7 +76,7 @@ async function main() {
     'profile-tech.svg': makeTechMeters(data),
     'profile-snake-still.svg': snake,
     'profile-snake.gif': gif,
-    'generated/neo/hero.svg': neo.makeHero(data),
+    'generated/neo/hero.svg': neo.makeHero(data, SHIPPING),
     'generated/neo/stats.svg': neo.makeStats(data),
     'generated/neo/activity.svg': neo.makeActivity(data),
     'generated/neo/languages.svg': neo.makeLanguages(data),
