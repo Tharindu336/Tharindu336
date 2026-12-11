@@ -33,14 +33,14 @@
 
 <p align="center">
   <a href="https://github.com/Tharindu336/tharindu-portfolio"><img src="./generated/neo/project-1.svg" alt="tharindu-portfolio — project" width="32%"></a>
-  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-2.svg" alt="Ananke — Human Behavioral model using Computed Vision  " width="32%"></a>
-  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-3.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Patient-prep-SL"><img src="./generated/neo/project-2.svg" alt="Patient-prep-SL — Privacy-first doctor visit preparation app for Sri Lanka. Download the Android APK below." width="32%"></a>
+  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-3.svg" alt="Ananke — Human Behavioral model using Computed Vision" width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-4.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
-  <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-5.svg" alt="health-diagnosis — project" width="32%"></a>
-  <a href="https://github.com/Tharindu336/customer-churn-probability-prediction"><img src="./generated/neo/project-6.svg" alt="customer-churn-probability-prediction — Machine Learning Regression Model to Predict Customer Churn Probability" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-4.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-5.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
+  <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-6.svg" alt="health-diagnosis — project" width="32%"></a>
 </p>
 
 <img src="./generated/neo/activity.svg" alt="Contribution radar for the last 12 months" width="100%">
@@ -58,4 +58,4 @@
 
 <img src="./generated/neo/footer.svg" alt="Learn. Make. Repeat." width="100%">
 
-<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-11 12:42 SLT</sub></p>
+<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-11 12:55 SLT</sub></p>
