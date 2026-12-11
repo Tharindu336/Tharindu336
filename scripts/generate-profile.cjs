@@ -14,10 +14,11 @@ const LIVE = [
   { name: 'PatientPrep SL', url: 'https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk', blurb: 'Android app that helps patients prepare for doctor visits, with an AI coach in English, Sinhala and Tamil', action: 'Download APK', logo: 'android', linkText: 'Download the Android app (APK)' }
 ];
 // Project cards that should open a different repo than the one GitHub reports (e.g. a project that moved).
-const REPO_LINKS = {
-  PatientPrepSL: 'https://github.com/Tharindu336/Patient-prep-SL'
-};
-const relink = list => (list || []).map(p => REPO_LINKS[p.name] ? { ...p, url: REPO_LINKS[p.name] } : p);
+// Example: { OldRepoName: 'https://github.com/Tharindu336/New-Repo' }
+const REPO_LINKS = {};
+// Repo descriptions are shown on the cards; drop stray leading punctuation such as ": ".
+const tidy = text => typeof text === 'string' ? text.replace(/^[\s:;,.\-–—|]+/, '').trim() || null : text;
+const relink = list => (list || []).map(p => ({ ...p, description: tidy(p.description), ...(REPO_LINKS[p.name] ? { url: REPO_LINKS[p.name] } : {}) }));
 // Shown after "now shipping →" on the hero card. Leave empty to show the latest public repo.
 const SHIPPING = 'Dakshastra';
 const root = path.resolve(__dirname, '..');
