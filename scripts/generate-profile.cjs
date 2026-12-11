@@ -10,8 +10,14 @@ const LINKEDIN = 'https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/';
 // Deployed projects, shown under the badges. Listed by hand: their repos may be private.
 const LIVE = [
   { name: 'Forest-Watch SL', url: 'https://forest-watch-two.vercel.app/', blurb: 'Satellite early warnings of forest degradation for four Sri Lankan forests' },
-  { name: 'Dakshastra', url: 'https://dakshastra.vercel.app/', blurb: 'AI study helper for university students, built from their own slides, notes and past papers' }
+  { name: 'Dakshastra', url: 'https://dakshastra.vercel.app/', blurb: 'AI study helper for university students, built from their own slides, notes and past papers' },
+  { name: 'PatientPrep SL', url: 'https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk', blurb: 'Android app that helps patients prepare for doctor visits, with an AI coach in English, Sinhala and Tamil', action: 'Download APK', logo: 'android', linkText: 'Download the Android app (APK)' }
 ];
+// Project cards that should open a different repo than the one GitHub reports (e.g. a project that moved).
+const REPO_LINKS = {
+  PatientPrepSL: 'https://github.com/Tharindu336/Patient-prep-SL'
+};
+const relink = list => (list || []).map(p => REPO_LINKS[p.name] ? { ...p, url: REPO_LINKS[p.name] } : p);
 // Shown after "now shipping →" on the hero card. Leave empty to show the latest public repo.
 const SHIPPING = 'Dakshastra';
 const root = path.resolve(__dirname, '..');
@@ -62,6 +68,7 @@ async function collect() {
 }
 async function main() {
   const data = process.argv.includes('--cached') ? JSON.parse(fs.readFileSync(path.join(root, 'generated/profile-data.json'), 'utf8')) : await collect();
+  data.projects = relink(data.projects); data.recent = relink(data.recent);
   // Render in memory before replacing the last known good snapshot.
   const dashboard = makeDashboard(data), snake = makeSnakeSVG(), gif = makeSnakeGIF();
   fs.mkdirSync(path.join(root, 'generated/neo'), { recursive: true });

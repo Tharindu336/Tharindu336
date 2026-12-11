@@ -696,8 +696,8 @@ function makeReadme(data, portfolio, linkedin, live = []) {
 <h3 align="center">🟢 Live now</h3>
 
 ${live.map(p => `<p align="center">
-  <a href="${esc(p.url)}"><img src="https://img.shields.io/badge/${encodeURIComponent(p.name.replaceAll('-', '--'))}-Open%20live%20site-1a1408?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="${esc(p.name)} live site"></a><br>
-  <sub>${esc(p.blurb)} · <a href="${esc(p.url)}">${esc(p.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a></sub>
+  <a href="${esc(p.url)}"><img src="https://img.shields.io/badge/${encodeURIComponent(p.name.replaceAll('-', '--'))}-${encodeURIComponent((p.action || 'Open live site').replaceAll('-', '--'))}-1a1408?style=for-the-badge&logo=${encodeURIComponent(p.logo || 'vercel')}&logoColor=4ade80" alt="${esc(p.name)} ${esc((p.action || 'live site').toLowerCase())}"></a><br>
+  <sub>${esc(p.blurb)} · <a href="${esc(p.url)}">${esc(p.linkText || p.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a></sub>
 </p>`).join('\n\n')}
 ` : '';
   const rows = [];

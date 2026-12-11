@@ -22,6 +22,11 @@
   <sub>AI study helper for university students, built from their own slides, notes and past papers · <a href="https://dakshastra.vercel.app/">dakshastra.vercel.app</a></sub>
 </p>
 
+<p align="center">
+  <a href="https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk"><img src="https://img.shields.io/badge/PatientPrep%20SL-Download%20APK-1a1408?style=for-the-badge&logo=android&logoColor=4ade80" alt="PatientPrep SL download apk"></a><br>
+  <sub>Android app that helps patients prepare for doctor visits, with an AI coach in English, Sinhala and Tamil · <a href="https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk">Download the Android app (APK)</a></sub>
+</p>
+
 <img src="./generated/neo/stats.svg" alt="Live GitHub stats" width="100%">
 
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>
@@ -33,7 +38,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/PatientPrepSL"><img src="./generated/neo/project-4.svg" alt="PatientPrepSL — Patients consulting AI powered Mobile app guide by Virtusa pvt ltd" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Patient-prep-SL"><img src="./generated/neo/project-4.svg" alt="PatientPrepSL — Patients consulting AI powered Mobile app guide by Virtusa pvt ltd" width="32%"></a>
   <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-5.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
   <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-6.svg" alt="health-diagnosis — project" width="32%"></a>
 </p>
