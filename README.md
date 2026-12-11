@@ -38,9 +38,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/Patient-prep-SL"><img src="./generated/neo/project-4.svg" alt="PatientPrepSL — Patients consulting AI powered Mobile app guide by Virtusa pvt ltd" width="32%"></a>
-  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-5.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
-  <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-6.svg" alt="health-diagnosis — project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-4.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
+  <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-5.svg" alt="health-diagnosis — project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/customer-churn-probability-prediction"><img src="./generated/neo/project-6.svg" alt="customer-churn-probability-prediction — Machine Learning Regression Model to Predict Customer Churn Probability" width="32%"></a>
 </p>
 
 <img src="./generated/neo/activity.svg" alt="Contribution radar for the last 12 months" width="100%">
@@ -58,4 +58,4 @@
 
 <img src="./generated/neo/footer.svg" alt="Learn. Make. Repeat." width="100%">
 
-<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-10 23:46 SLT</sub></p>
+<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-11 12:42 SLT</sub></p>
