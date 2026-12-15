@@ -58,4 +58,4 @@
 
 <img src="./generated/neo/footer.svg" alt="Learn. Make. Repeat." width="100%">
 
-<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-14 11:11 SLT</sub></p>
+<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2026-12-15 07:20 SLT</sub></p>
