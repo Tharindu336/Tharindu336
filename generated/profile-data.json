@@ -1,6 +1,6 @@
 {
   "username": "Tharindu336",
-  "generatedAt": "2026-12-30T23:39:20.583Z",
+  "generatedAt": "2026-12-31T06:25:50.461Z",
   "calendarSource": "GitHub GraphQL contribution calendar",
   "user": {
     "name": "Tharindu Abeysinghe ",
@@ -20,10 +20,6 @@
       "count": 12
     },
     "months": [
-      {
-        "date": "2025-12",
-        "count": 0
-      },
       {
         "date": "2026-01",
         "count": 4
@@ -73,17 +69,13 @@
         "count": 34
       }
     ],
-    "last30": 34,
+    "last30": 27,
     "activeRate": 0.04657534246575343,
     "stars": 2,
     "forks": 0,
     "ownRepos": 13
   },
   "days": [
-    {
-      "date": "2025-12-31",
-      "count": 0
-    },
     {
       "date": "2026-01-01",
       "count": 0
@@ -1539,6 +1531,10 @@
     {
       "date": "2026-12-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0
     }
   ],
   "languages": [
@@ -1640,7 +1636,7 @@
     {
       "name": "Tharindu336",
       "url": "https://github.com/Tharindu336/Tharindu336",
-      "pushedAt": "2026-12-30T20:46:46Z",
+      "pushedAt": "2026-12-30T23:39:23Z",
       "language": "JavaScript"
     },
     {
