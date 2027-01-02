@@ -37,15 +37,15 @@
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/tharindu-portfolio"><img src="./generated/neo/project-1.svg" alt="tharindu-portfolio — project" width="32%"></a>
-  <a href="https://github.com/Tharindu336/Patient-prep-SL"><img src="./generated/neo/project-2.svg" alt="Patient-prep-SL — Privacy-first doctor visit preparation app for Sri Lanka. Download the Android APK below." width="32%"></a>
-  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-3.svg" alt="Ananke — Human Behavioral model using Computed Vision" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Sanni-Yaku"><img src="./generated/neo/project-1.svg" alt="Sanni-Yaku — Game about Ancient and traditional Legend call 18th Sanni" width="32%"></a>
+  <a href="https://github.com/Tharindu336/tharindu-portfolio"><img src="./generated/neo/project-2.svg" alt="tharindu-portfolio — project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Patient-prep-SL"><img src="./generated/neo/project-3.svg" alt="Patient-prep-SL — Privacy-first doctor visit preparation app for Sri Lanka. Download the Android APK below." width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-4.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
-  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-5.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
-  <a href="https://github.com/Tharindu336/health-diagnosis"><img src="./generated/neo/project-6.svg" alt="health-diagnosis — project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Ananke"><img src="./generated/neo/project-4.svg" alt="Ananke — Human Behavioral model using Computed Vision" width="32%"></a>
+  <a href="https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622"><img src="./generated/neo/project-5.svg" alt="Industrial-Application-development-project---ITE5622 — Code Sharing Environment for Industrial Application development project" width="32%"></a>
+  <a href="https://github.com/Tharindu336/NeuroAurum"><img src="./generated/neo/project-6.svg" alt="NeuroAurum — Intelligent Real Estate price predictor" width="32%"></a>
 </p>
 
 <img src="./generated/neo/activity.svg" alt="Contribution radar for the last 12 months" width="100%">
@@ -63,4 +63,4 @@
 
 <img src="./generated/neo/footer.svg" alt="Learn. Make. Repeat." width="100%">
 
-<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2027-01-02 21:48 SLT</sub></p>
+<p align="center"><sub>Every card above is rebuilt from live GitHub data every 3 hours · last sync 2027-01-03 00:12 SLT</sub></p>

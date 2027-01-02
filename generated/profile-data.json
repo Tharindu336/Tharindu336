@@ -1,11 +1,11 @@
 {
   "username": "Tharindu336",
-  "generatedAt": "2027-01-02T16:18:14.862Z",
+  "generatedAt": "2027-01-02T18:42:00.742Z",
   "calendarSource": "GitHub GraphQL contribution calendar",
   "user": {
     "name": "Tharindu Abeysinghe ",
     "url": "https://github.com/Tharindu336",
-    "publicRepos": 18,
+    "publicRepos": 19,
     "followers": 11,
     "following": 12,
     "joined": "2024-04-10T07:04:36Z"
@@ -77,7 +77,7 @@
     "activeRate": 0.049315068493150684,
     "stars": 2,
     "forks": 0,
-    "ownRepos": 13
+    "ownRepos": 14
   },
   "days": [
     {
@@ -1544,37 +1544,47 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 411329,
-      "percent": 50.60922418194905
+      "bytes": 425715,
+      "percent": 50.596150692062494
     },
     {
       "name": "TypeScript",
       "bytes": 196967,
-      "percent": 24.234486407342924
+      "percent": 23.40949229734323
     },
     {
       "name": "CSS",
       "bytes": 131446,
-      "percent": 16.172893430369545
+      "percent": 15.622333307186373
     },
     {
       "name": "Python",
       "bytes": 45047,
-      "percent": 5.542506659448419
+      "percent": 5.3538277961202665
     },
     {
       "name": "HTML",
-      "bytes": 21726,
-      "percent": 2.6731302791124016
+      "bytes": 35983,
+      "percent": 4.276573036779265
     },
     {
       "name": "Prolog",
       "bytes": 6240,
-      "percent": 0.7677590417776574
+      "percent": 0.7416228705083682
     }
   ],
   "languageScope": "Language bytes across owned public repositories; Jupyter Notebook files excluded.",
   "projects": [
+    {
+      "name": "Sanni-Yaku",
+      "url": "https://github.com/Tharindu336/Sanni-Yaku",
+      "description": "Game about Ancient and traditional Legend call 18th Sanni",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2027-01-02T18:40:31Z",
+      "topics": []
+    },
     {
       "name": "tharindu-portfolio",
       "url": "https://github.com/Tharindu336/tharindu-portfolio",
@@ -1624,23 +1634,19 @@
       "forks": 0,
       "pushedAt": "2026-05-20T11:53:01Z",
       "topics": []
-    },
-    {
-      "name": "health-diagnosis",
-      "url": "https://github.com/Tharindu336/health-diagnosis",
-      "description": null,
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-04-11T07:22:38Z",
-      "topics": []
     }
   ],
   "recent": [
     {
       "name": "Tharindu336",
       "url": "https://github.com/Tharindu336/Tharindu336",
-      "pushedAt": "2027-01-02T06:22:40Z",
+      "pushedAt": "2027-01-02T18:41:49Z",
+      "language": "JavaScript"
+    },
+    {
+      "name": "Sanni-Yaku",
+      "url": "https://github.com/Tharindu336/Sanni-Yaku",
+      "pushedAt": "2027-01-02T18:40:31Z",
       "language": "JavaScript"
     },
     {
@@ -1660,12 +1666,6 @@
       "url": "https://github.com/Tharindu336/Ananke",
       "pushedAt": "2026-09-24T05:38:07Z",
       "language": "Python"
-    },
-    {
-      "name": "Industrial-Application-development-project---ITE5622",
-      "url": "https://github.com/Tharindu336/Industrial-Application-development-project---ITE5622",
-      "pushedAt": "2026-07-08T08:25:15Z",
-      "language": "JavaScript"
     }
   ]
 }
