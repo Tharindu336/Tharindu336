@@ -27,6 +27,11 @@
   <sub>Android app that helps patients prepare for doctor visits, with an AI coach in English, Sinhala and Tamil · <a href="https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk">Download the Android app (APK)</a></sub>
 </p>
 
+<p align="center">
+  <a href="https://sanni-yaku-web.vercel.app/"><img src="https://img.shields.io/badge/Sanni%20Yaku-Play%20live-1a1408?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="Sanni Yaku play live"></a><br>
+  <sub>Sinhala folk-horror game about the eighteen Sanni demons, free in your browser · <a href="https://sanni-yaku-web.vercel.app/">sanni-yaku-web.vercel.app</a></sub>
+</p>
+
 <img src="./generated/neo/stats.svg" alt="Live GitHub stats" width="100%">
 
 <h3 align="center">⚡ Latest builds — auto-picked from my most recently pushed repos</h3>

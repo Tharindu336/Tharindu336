@@ -11,7 +11,8 @@ const LINKEDIN = 'https://www.linkedin.com/in/tharindu-abeysinghe-226a912b3/';
 const LIVE = [
   { name: 'Forest-Watch SL', url: 'https://forest-watch-two.vercel.app/', blurb: 'Satellite early warnings of forest degradation for four Sri Lankan forests' },
   { name: 'Dakshastra', url: 'https://dakshastra.vercel.app/', blurb: 'AI study helper for university students, built from their own slides, notes and past papers' },
-  { name: 'PatientPrep SL', url: 'https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk', blurb: 'Android app that helps patients prepare for doctor visits, with an AI coach in English, Sinhala and Tamil', action: 'Download APK', logo: 'android', linkText: 'Download the Android app (APK)' }
+  { name: 'PatientPrep SL', url: 'https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk', blurb: 'Android app that helps patients prepare for doctor visits, with an AI coach in English, Sinhala and Tamil', action: 'Download APK', logo: 'android', linkText: 'Download the Android app (APK)' },
+  { name: 'Sanni Yaku', url: 'https://sanni-yaku-web.vercel.app/', blurb: 'Sinhala folk-horror game about the eighteen Sanni demons, free in your browser', action: 'Play live' }
 ];
 // Project cards that should open a different repo than the one GitHub reports (e.g. a project that moved).
 // Example: { OldRepoName: 'https://github.com/Tharindu336/New-Repo' }
